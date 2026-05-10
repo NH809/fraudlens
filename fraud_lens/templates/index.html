@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Phish Detection</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}">
+
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+
+<header>
+
+    <div class="logo">
+        🛡 Smart Phish
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#check">Check URL</a>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+<section class="hero" id="home">
+
+    <div class="hero-left">
+
+        <h1>
+            Smart Phish <br>
+            <span>Detection System</span>
+        </h1>
+
+        <p>
+            Detect phishing websites in real-time using machine learning and stay safe online.
+        </p>
+
+        <form action="/predict" method="POST" id="check">
+
+            <input
+                type="text"
+                name="url"
+                placeholder="Enter URL to check..."
+                required
+            >
+
+            <button type="submit">Check URL</button>
+
+        </form>
+
+    </div>
+
+    <div class="hero-right">
+
+        <img src="{{ url_for('static', filename='hero.png') }}" alt="Phishing Detection">
+
+    </div>
+
+</section>
+
+<section class="top-features">
+
+    <div class="feature-card">
+        <h3>⏱ Real-time Detection</h3>
+        <p>Instantly analyze and detect phishing websites.</p>
+    </div>
+
+    <div class="feature-card">
+        <h3>🎯 High Accuracy</h3>
+        <p>Machine learning models for better accuracy.</p>
+    </div>
+
+    <div class="feature-card">
+        <h3>👨‍💻 User Friendly</h3>
+        <p>Simple and easy to use interface.</p>
+    </div>
+
+    <div class="feature-card">
+        <h3>🛡 Stay Safe</h3>
+        <p>Protect yourself from online threats.</p>
+    </div>
+
+</section>
+
+<section class="about" id="about">
+
+    <div class="about-image">
+        <img src="https://cdn-icons-png.flaticon.com/512/2092/2092663.png">
+    </div>
+
+    <div class="about-content">
+
+        <h2>About The Project</h2>
+
+        <p>
+            This project uses machine learning techniques to detect phishing websites. It analyzes multiple features extracted from URLs and websites to determine whether they are legitimate or phishing.
+        </p>
+
+        <div class="stats">
+
+            <div class="stat-box">
+                <h3>12000+</h3>
+                <p>URLs in Dataset</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>9</h3>
+                <p>Features Used</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>5</h3>
+                <p>ML Algorithms</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>95%+</h3>
+                <p>Accuracy</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="workflow">
+
+    <h2>How It Works</h2>
+
+    <div class="workflow-grid">
+
+        <div class="workflow-step">
+            <div class="circle">1</div>
+            <h4>User Input</h4>
+            <p>User enters a URL to analyze.</p>
+        </div>
+
+        <div class="workflow-step">
+            <div class="circle">2</div>
+            <h4>Feature Extraction</h4>
+            <p>Important URL features are extracted.</p>
+        </div>
+
+        <div class="workflow-step">
+            <div class="circle">3</div>
+            <h4>Machine Learning</h4>
+            <p>Model processes the data.</p>
+        </div>
+
+        <div class="workflow-step">
+            <div class="circle">4</div>
+            <h4>Prediction</h4>
+            <p>Website is classified.</p>
+        </div>
+
+        <div class="workflow-step">
+            <div class="circle">5</div>
+            <h4>Result</h4>
+            <p>Displays phishing or legitimate.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="features-section" id="features">
+
+    <h2>Features</h2>
+
+    <div class="feature-grid">
+
+        <div class="big-card">
+            <h3>⚡ Real-time Detection</h3>
+            <p>Detect phishing websites instantly.</p>
+        </div>
+
+        <div class="big-card">
+            <h3>🧠 Machine Learning</h3>
+            <p>Uses advanced ML algorithms.</p>
+        </div>
+
+        <div class="big-card">
+            <h3>📊 Feature Analysis</h3>
+            <p>Analyzes URL and website features.</p>
+        </div>
+
+        <div class="big-card">
+            <h3>🎯 High Accuracy</h3>
+            <p>Provides reliable predictions.</p>
+        </div>
+
+        <div class="big-card">
+            <h3>🔐 Secure</h3>
+            <p>Protects users from threats.</p>
+        </div>
+
+        <div class="big-card">
+            <h3>💻 User Friendly</h3>
+            <p>Simple modern interface.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="performance">
+
+    <h2>Performance</h2>
+
+    <div class="performance-boxes">
+
+        <div class="perf-card">
+            <h3>Accuracy</h3>
+            <span>96.35%</span>
+        </div>
+
+        <div class="perf-card">
+            <h3>Precision</h3>
+            <span>95.82%</span>
+        </div>
+
+        <div class="perf-card">
+            <h3>Recall</h3>
+            <span>96.12%</span>
+        </div>
+
+        <div class="perf-card">
+            <h3>F1 Score</h3>
+            <span>95.97%</span>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <div class="contact-left">
+
+        <h2>Contact</h2>
+
+        <p>📧 nikitaholimath15@gmail.com</p>
+        <p>📞 +91 9964444719</p>
+        <p>📍 Hubli</p>
+
+    </div>
+
+    <div class="contact-right">
+
+        <form>
+
+            <input type="text" placeholder="Your Name">
+
+            <input type="email" placeholder="Your Email">
+
+            <textarea placeholder="Message"></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>© 2026 Smart Phish Detection System. All rights reserved.</p>
+
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

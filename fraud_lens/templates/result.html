@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>URL Analysis Result</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+
+<header>
+
+    <div class="logo">
+        🛡 Smart Phish
+    </div>
+
+</header>
+
+<section class="result-page">
+
+    <h1>URL Analysis Result</h1>
+
+    <div class="result-box">
+
+        <div class="result-status">
+
+            <h2>{{ result }}</h2>
+
+            <p><strong>URL:</strong> {{ url }}</p>
+
+            <p><strong>Confidence:</strong> {{ percentage }}%</p>
+
+            <p><strong>Risk Level:</strong> {{ danger }}</p>
+
+        </div>
+
+    </div>
+
+    <a href="/" class="back-button">Check Another URL</a>
+
+</section>
+
+</body>
+</html>
